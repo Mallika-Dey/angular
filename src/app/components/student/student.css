@@ -1,0 +1,58 @@
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.form-control[readonly] {
+    background-color: #f8f9fa;
+}
+
+.loading {
+    color: #007bff;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.error {
+    color: #dc3545;
+    margin-top: 10px;
+}
+
+.instruction {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
